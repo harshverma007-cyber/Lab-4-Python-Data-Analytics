@@ -1,0 +1,16 @@
+Sample 3
+
+Input:
+5
+Chair Furniture 2 100
+Desk Furniture 1 200
+Lamp Home 5 20
+Chair Furniture 1 100
+Lamp Home 5 20
+Output:
+Total Revenue: 700.00
+Top Product: Chair (300.00)
+Category Revenue
+Furniture: 500.00
+Home: 200.00
+Saved category_report.csv and category_sales.png

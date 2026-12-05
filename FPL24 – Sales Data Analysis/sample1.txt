@@ -1,0 +1,16 @@
+Sample 1
+
+Input:
+5
+Pen Stationery 10 2.5
+Book Stationery 5 20
+Bottle Kitchen 4 15
+Pen Stationery 8 2.5
+Mug Kitchen 3 20
+Output:
+Total Revenue: 265.00
+Top Product: Book (100.00)
+Category Revenue
+Kitchen: 120.00
+Stationery: 145.00
+Saved category_report.csv and category_sales.png

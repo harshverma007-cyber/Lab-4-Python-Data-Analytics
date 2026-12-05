@@ -1,0 +1,15 @@
+Sample 2
+
+Input:
+4
+Alpha Tech 2 50
+Beta Tech 5 20
+Gamma Home 4 25
+Delta Home 2 50
+Output:
+Total Revenue: 400.00
+Top Product: Alpha (100.00)
+Category Revenue
+Home: 200.00
+Tech: 200.00
+Saved category_report.csv and category_sales.png
