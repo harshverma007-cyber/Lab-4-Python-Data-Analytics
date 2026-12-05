@@ -1,0 +1,15 @@
+Sample 1
+
+Input:
+4
+Aman 78 82
+Riya 91 88
+Karan 55 90
+Neha 67 75
+Output:
+Eligible Students
+Name Marks Attendance
+Riya 91 88.00
+Aman 78 82.00
+Neha 67 75.00
+Total Eligible: 3

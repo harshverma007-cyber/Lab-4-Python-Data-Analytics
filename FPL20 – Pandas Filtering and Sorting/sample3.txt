@@ -1,0 +1,16 @@
+Sample 3
+
+Input:
+4
+Zoya 85 80
+Aman 85 90
+Riya 72 80
+Karan 85 75
+Output:
+Eligible Students
+Name Marks Attendance
+Aman 85 90.00
+Karan 85 75.00
+Zoya 85 80.00
+Riya 72 80.00
+Total Eligible: 4

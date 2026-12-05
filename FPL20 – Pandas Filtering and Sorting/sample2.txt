@@ -1,0 +1,10 @@
+Sample 2
+
+Input:
+3
+Aman 58 90
+Riya 80 70
+Karan 45 60
+Output:
+No Eligible Students
+Total Eligible: 0
