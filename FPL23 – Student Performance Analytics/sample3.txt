@@ -1,0 +1,13 @@
+Sample 3
+
+Input:
+3
+Arun 45 55 60 80
+Bina 70 65 75 88
+Charu 90 85 80 92
+Output:
+Class Average: 69.44
+Topper: Charu (85.00)
+Students Passed: 3
+Students Failed: None
+Saved student_report.csv

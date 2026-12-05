@@ -1,0 +1,13 @@
+Sample 2
+
+Input:
+3
+Asha 80 80 80 90
+Dev 80 80 80 85
+Mira 70 75 80 95
+Output:
+Class Average: 78.33
+Topper: Asha (80.00)
+Students Passed: 3
+Students Failed: None
+Saved student_report.csv

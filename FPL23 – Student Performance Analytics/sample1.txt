@@ -1,0 +1,14 @@
+Sample 1
+
+Input:
+4
+Aman 80 90 70 90
+Riya 90 80 70 85
+Karan 35 80 75 90
+Neha 60 65 70 70
+Output:
+Class Average: 72.08
+Topper: Aman (80.00)
+Students Passed: 2
+Students Failed: Karan, Neha
+Saved student_report.csv
