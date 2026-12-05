@@ -1,0 +1,1 @@
+category_report.csv and category_sales.png were generated using Sample 1.
