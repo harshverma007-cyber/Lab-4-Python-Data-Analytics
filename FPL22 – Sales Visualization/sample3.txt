@@ -1,0 +1,13 @@
+Sample 3
+
+Input:
+5
+A 10
+B 25.75
+C 18
+D 32.25
+E 15
+Output:
+Total Sales: 101.00
+Highest Sales: D (32.25)
+Charts saved: sales_line.png, sales_bar.png

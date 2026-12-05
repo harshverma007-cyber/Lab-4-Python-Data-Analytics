@@ -1,0 +1,12 @@
+Sample 1
+
+Input:
+4
+Jan 120.5
+Feb 150
+Mar 135.5
+Apr 180
+Output:
+Total Sales: 586.00
+Highest Sales: Apr (180.00)
+Charts saved: sales_line.png, sales_bar.png

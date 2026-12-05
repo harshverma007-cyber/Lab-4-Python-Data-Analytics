@@ -1,0 +1,11 @@
+Sample 2
+
+Input:
+3
+North 50
+South 50
+West 25
+Output:
+Total Sales: 125.00
+Highest Sales: North (50.00)
+Charts saved: sales_line.png, sales_bar.png
