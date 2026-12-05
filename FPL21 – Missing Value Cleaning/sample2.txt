@@ -1,0 +1,14 @@
+Sample 2
+
+Input:
+4
+A 5
+A 7
+B 10
+B 14
+Output:
+Missing values filled: 0
+Category Averages
+A: 6.00
+B: 12.00
+Saved cleaned_data.csv

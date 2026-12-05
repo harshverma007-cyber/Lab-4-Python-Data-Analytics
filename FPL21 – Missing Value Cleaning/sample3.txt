@@ -1,0 +1,16 @@
+Sample 3
+
+Input:
+6
+Books NA
+Games 12
+Books 18
+Games NA
+Books 24
+Games 18
+Output:
+Missing values filled: 2
+Category Averages
+Books: 21.00
+Games: 15.00
+Saved cleaned_data.csv

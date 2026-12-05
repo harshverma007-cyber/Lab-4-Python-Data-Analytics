@@ -1,0 +1,15 @@
+Sample 1
+
+Input:
+5
+Food 10
+Travel NA
+Food 20
+Travel 30
+Food NA
+Output:
+Missing values filled: 2
+Category Averages
+Food: 15.00
+Travel: 30.00
+Saved cleaned_data.csv
